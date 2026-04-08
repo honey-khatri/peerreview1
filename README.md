@@ -1,0 +1,1 @@
+![alt text](<Clinic management system ER diagram.png>)
